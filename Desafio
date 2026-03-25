@@ -1,0 +1,38 @@
+def verificar_triangulo():
+    print ("=== Analisador Geométrico de triangulos ===")
+
+    try:
+        x = float(input("Digite o comprimento do lado X: "))
+        y = float(input("Digite o comprimento do lado Y: "))
+        z = float(input("Digite o comprimento do lado Z: "))
+        print("-" * 40)
+
+        if not (x + y > z and z + x > y and y + z > x):
+            print ("Result.: os valores encontrados nao sao um triangulo.")
+            print ("Motivo: Um lado não pode ser maior ou igual a soma dos outos dois.")
+            return
+        
+        if x == y == z:
+            classificacao_lados = "Equilatero (todos os lados iguais)"
+        elif x == y or x == z or y == z:
+            classificacao_lados = "Isósceles (dois lados iguais)"
+        else:
+            classificacao_lados = ("Escaleno (todos os lados diferentes")
+
+        lados = sorted ([x, y, z])
+        cat1, cat2, hipo = lados[0], lados [1], lados [2]
+        if round (hipo**2,2) == round(cat1*2 + cat2**2, 2):
+            classificacao_angulo = "Sim, é um triangulo retangulo."
+        else:
+            classificacao_angulo = "Nao é um triangulo retangulo."
+        
+        print(f"ESTADO: Triangulo Valido")
+        print(f"TIPO {classificacao_lados}")
+        print(f"RETÂNGULO: {classificacao_angulo}")
+
+    except ValueError:
+        print("Erro: Por favor insira apenas numeros validos.")
+
+
+if __name__ == "__main__":
+    verificar_triangulo()

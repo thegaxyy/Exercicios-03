@@ -1,0 +1,20 @@
+#Leia uma temperatura qualquer e informe se esta quente (maior que 25.)
+#Leia um numero inteiro qualquer e informe se ele é par.
+
+temperatura = int(input("Digite a temperatura: "))
+if temperatura > 25:    
+    print("Está quente.")
+else:
+    print("Está frio.")
+
+    
+numero = int(input("Digite um número inteiro: "))
+if numero %2>0:
+    print("O número é ímpar.")
+else: 
+    print("O número é par.")
+
+ #Alem de imprimir se esta quente , imprima tambem se esta frio.
+if temperatura > 25:    
+    print("Está quente.")
+

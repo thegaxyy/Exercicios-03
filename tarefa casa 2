@@ -1,0 +1,9 @@
+numero = int(input("Digite um numero:"))
+if numero < 10: 
+    print("O numero é menor que 10.")
+
+elif 10 <= numero <= 50:
+    print("O numero esta entre 10 e 50")
+
+else:
+    print ("O numero é maior que 50")

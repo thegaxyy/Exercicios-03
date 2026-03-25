@@ -1,0 +1,10 @@
+usuario = input("Digite o usuário: ")
+senha = input("Digite a senha: ")
+
+if usuario == "chef" and senha == "1234":
+    print ("Acesso permitido! bem vindo, chef. ")
+
+elif usuario == "convidado" and senha == "":
+    print("Acesso restrito.")
+else:
+    print("Acesso bloqueado!")

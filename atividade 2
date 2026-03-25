@@ -1,0 +1,12 @@
+#se a temperatura for maior que 25, esta quente.
+#se atemperatura estiver entre 18 e 25, esta morno.
+#se a temperatua estiver abaixo de 18, esta fria.
+
+temperatura = int(input("Digite a temperatura: "))
+if temperatura > 25:    
+    print("Está quente.")
+elif temperatura >= 18:
+    print("Está morno.")
+else:    print("Está frio.")
+
+
